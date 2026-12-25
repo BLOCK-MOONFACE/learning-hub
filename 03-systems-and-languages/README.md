@@ -36,3 +36,47 @@
 - [ ] **網路與協定**：熟練 TCP 三次握手/四次揮手、滑動視窗、UDP、HTTP/2 & 3 與二進位通訊協定（如 CTP/SPI/I2C/UART）
 - [ ] **Debug 能力**：熟練看懂 Core Dump、使用 GDB / Valgrind / Sanitizer 定位記憶體錯誤與效能瓶頸
 - [ ] **數位邏輯基礎**：能讀懂基本邏輯閘、狀態機（FSM）與時序分析概念
+
+# 🔧 03 - 系統底層與語言 (Systems & Languages)
+
+手機版系統底層與硬體/語言專區。涵蓋 C / C++ / Rust / 記憶體與並發 / 網路與 CTP 協定 / Debug / 編譯器 / 數位邏輯。
+
+---
+
+## 📚 免費中文教材與核心讀物（至少 5 項）
+
+* [cppreference 中文版](https://zh.cppreference.com/) — C/C++ 最權威語法、記憶體模型與 STL 速查手冊
+* [菜鳥教程 Runoob（C / C++ / Linux / 設計模式）](https://www.runoob.com/) — 快速對照 C/C++ 語法與基礎概念
+* [The Rust Programming Language 中文版](https://kaisery.github.io/trpl-zh-cn/) — 所有權、借用檢查器、生命週期與並發系統講解
+* [Rust by Example 中文版](https://rustwiki.org/zh-CN/rust-by-example/) — 用精簡範例快速理解 Rust 特性
+* [Crafting Interpreters](https://craftinginterpreters.com/) — 手機排版極佳，讀懂詞法分析、AST、Bytecode 與 VM
+* [Beej's Guide to Network Programming](https://beej.us/guide/bgnet/) — Socket 網路程式設計經典免費指南
+* [GDB 官方手冊](https://sourceware.org/gdb/documentation/) — 斷點、Watchpoint、Backtrace 與 Core Dump 排查手冊
+
+---
+
+## 💻 手機友善練習與實戰靶場（至少 5 項）
+
+* [HDLBits](https://hdlbits.01xz.net/) — 數位邏輯與 Verilog 線上刷題靶場
+* [Compiler Explorer (Godbolt)](https://godbolt.org/) — 瀏覽器直接看 C/C++/Rust 編譯後的組語輸出
+* [Exercism（C / C++ / Rust）](https://exercism.org/) — 免費語言邏輯與語法練習
+* [OverTheWire Bandit](https://overthewire.org/wargames/bandit/) — 搭配手機 SSH 連線做系統/檔案/權限闖關靶場
+* [Codewars（C / C++ / Rust）](https://www.codewars.com/) — 位元運算與演算法小題練習
+
+---
+
+## 🎯 學習里程碑檢核表（至少 5 項）
+
+- [ ] 清楚區分 Stack / Heap / Data / BSS，掌握指標運算與記憶體對齊
+- [ ] 能辨識並排查 Memory Leak、Use-After-Free、Buffer Overflow 與 UB
+- [ ] 理解 Process / Thread / Coroutine、Mutex、死鎖與無鎖並發概念
+- [ ] 熟練 TCP/UDP 協定細節、封包格式與二進位通訊協定（如 CTP/SPI/I2C/UART）
+- [ ] 會看 Core Dump 與 Stack Trace，掌握 GDB / Sanitizer 除錯思路
+- [ ] 掌握基本組合語言、數位邏輯閘、狀態機與時序觀念
+
+---
+
+## 📝 刷題與踩坑筆記區
+
+> 記錄指標/並發/協定/Debug 心得：
+> *
