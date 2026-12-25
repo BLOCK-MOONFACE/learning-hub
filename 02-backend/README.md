@@ -35,3 +35,48 @@
 - [ ] **資料庫底子**：熟練 SQL Join、子查詢、Index（B+ Tree）最佳化與交易隔離級別
 - [ ] **快取與佇列**：理解 Redis 常見應用場景與 Message Queue（Kafka / RabbitMQ）削峰填谷概念
 - [ ] **系統設計**：能說出負載平衡、限流（Rate Limiting）、讀寫分離與微服務常見容錯設計
+# ⚙️ 02 - 後端與資料庫 (Backend)
+
+手機版後端開發、資料庫與系統架構專區。涵蓋 Node.js / .NET / C# / Java / Go / Python / SQL / MongoDB / Redis / System Design。
+
+---
+
+## 📚 免費中文教材與官方文件（至少 5 項）
+
+* [菜鳥教程 Runoob（SQL / Python / Java / Go / PHP / Redis）](https://www.runoob.com/) — 後端語言與 SQL/NoSQL 基礎語法速查快
+* [System Design Primer 中文版](https://github.com/donnemartin/system-design-primer/blob/master/README-zh-Hans.md) — 負載平衡、快取、分片、CAP 與分散式系統核心
+* [Refactoring.Guru 設計模式中文](https://refactoringguru.cn/design-patterns) — 圖解清楚，非常適合通勤用手機讀
+* [Microsoft Learn（.NET / C# 繁體中文）](https://learn.microsoft.com/zh-tw/dotnet/) — 免費模組化教學，手機閱讀排版佳
+* [FastAPI 官方文件（中文）](https://fastapi.tiangolo.com/zh/) — 現代 Python 後端 API、型別驗證與依賴注入清楚
+* [Go Tour 中文導覽](https://go-tour-zh.appspot.com/) — 互動式學 Go 語法、Goroutine 與 Channel
+* [Redis 官方文件](https://redis.io/docs/latest/) — 資料結構、持久化與快取策略手冊
+
+---
+
+## 💻 手機友善刷題與練習平台（至少 5 項）
+
+* [SQLBolt](https://sqlbolt.com/) — 互動式 SQL 練習，短題目手機好做
+* [SQLZoo](https://sqlzoo.net/) — 經典 SQL 查詢題庫
+* [LeetCode Database 題庫](https://leetcode.com/problemset/database/) — SQL 進階查詢與視窗函數實戰
+* [Exercism（Go / C# / Java / Python）](https://exercism.org/) — 免費無付費牆後端語言練習
+* [Codewars](https://www.codewars.com/) — 字串、邏輯與資料結構小題刷題
+* [MongoDB University](https://learn.mongodb.com/) — 免費 NoSQL 資料庫課程與練習
+
+---
+
+## 🎯 學習里程碑檢核表（至少 5 項）
+
+- [ ] 熟練 HTTP 方法、狀態碼、RESTful API 設計與 JWT / Session 驗證
+- [ ] 精通 SQL Join、子查詢、Group By、Index 原理與慢查詢排查
+- [ ] 理解 ACID、交易隔離級別、Deadlock 成因與解法
+- [ ] 掌握 Redis 常見資料結構與快取穿透、擊穿、雪崩處理
+- [ ] 理解 Message Queue（Kafka / RabbitMQ）非同步解耦與削峰填谷
+- [ ] 能拆解高併發系統設計：負載平衡、限流、讀寫分離與容錯
+
+---
+
+## 📝 刷題與踩坑筆記區
+
+> 順手記錄 SQL 寫法、架構取捨或面試考題：
+> *
+
