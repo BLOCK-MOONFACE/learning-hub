@@ -48,3 +48,48 @@
 
 > 遇到觀念卡關或刷題有收穫時，順手記在這裡或另開小筆記：
 > *
+# 🎨 01 - 前端開發 (Frontend)
+
+手機版前端學習與刷題專區。涵蓋 HTML / CSS / JavaScript / TypeScript / React / Vue / Tailwind CSS / Web APIs，主打免費中文教材與手機好讀的刷題平台。
+
+---
+
+## 📚 免費中文教材與官方文件（至少 5 項）
+
+* [MDN Web Docs（繁體中文）](https://developer.mozilla.org/zh-TW/) — 網頁技術權威手冊，查 HTML、CSS、JS 語法與 Web APIs 首選
+* [菜鳥教程 Runoob（前端/HTML/CSS/JS/Vue）](https://www.runoob.com/) — 片段式中文教學與線上 Try it 範例，手機快速查基礎語法方便
+* [JavaScript.info 現代 JavaScript 教學](https://zh.javascript.info/) — 閉包、原型鏈、Promise、Async/Await 與 Event Loop 講解透徹
+* [React 官方文件（中文）](https://zh-hant.react.dev/) — Hooks、狀態管理與互動式範例清晰
+* [Vue.js 官方文件（中文）](https://zh-hk.vuejs.org/) — 響應式原理與 Composition API 文件結構完整
+* [TypeScript 官方文件](https://www.typescriptlang.org/docs/handbook/intro.html) — 型別系統、泛型、介面與工具型別速查
+* [W3Schools 互動教學](https://www.w3schools.com/) — 短小範例多，適合手機零碎時間看單一知識點
+
+---
+
+## 💻 手機友善刷題與實戰靶場（至少 5 項）
+
+* [Exercism（JavaScript / TypeScript）](https://exercism.org/tracks/javascript) — 免費無付費牆，看題與寫解題思路很順
+* [Codewars（JS / TS）](https://www.codewars.com/) — 分級明確，解完可看他人簡潔寫法
+* [freeCodeCamp](https://www.freecodecamp.org/) — 免費系統化課程與前端挑戰題
+* [JS Challenger](https://www.jschallenger.com/) — 專攻 JS 基礎到進階小題，手機點開就能做
+* [CSSBattle](https://cssbattle.dev/) — 純 CSS 版面與定位挑戰靶場
+* [Frontend Mentor](https://www.frontendmentor.io/) — 真實 UI 版面切版與元件挑戰（手機可先看設計稿與需求）
+
+---
+
+## 🎯 學習里程碑檢核表（至少 5 項）
+
+- [ ] 熟練 HTML 語意化標籤、表單驗證與無障礙基本概念
+- [ ] 掌握 Flexbox、Grid、RWD 響應式斷點與常見 CSS 動畫/定位
+- [ ] 搞懂作用域、閉包、`this`、原型鏈、事件迴圈與非同步處理
+- [ ] 能用 TypeScript 寫介面、聯合型別、型別守衛與泛型
+- [ ] 掌握 React 或 Vue 的元件拆解、狀態管理與生命週期/副作用
+- [ ] 會用瀏覽器 DevTools 排查版面跑版、API 請求與渲染效能
+
+---
+
+## 📝 刷題與踩坑筆記區
+
+> 遇到觀念卡關或刷題有收穫時，順手記在這裡：
+> *
+
