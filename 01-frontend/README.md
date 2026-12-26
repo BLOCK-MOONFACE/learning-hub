@@ -92,4 +92,8 @@
 
 > 遇到觀念卡關或刷題有收穫時，順手記在這裡：
 > *
+### jQuery（維護舊專案 / 快速操作 DOM 速查）
+* [菜鳥教程 Runoob：jQuery 教學](https://www.runoob.com/jquery/jquery-tutorial.html) — 選擇器、事件、動畫與 AJAX 基礎中文速查，手機排版清楚
+* [jQuery 官方 API 文件](https://api.jquery.com/) — 最權威的語法與參數查詢（英文，但程式碼範例直覺好懂）
+* [MDN Web Docs：從 jQuery 轉移到原生 JS 觀念](https://developer.mozilla.org/zh-TW/) — 對照 `querySelector` 與 `fetch` 等現代原生寫法
 
