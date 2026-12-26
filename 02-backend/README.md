@@ -79,4 +79,28 @@
 
 > 順手記錄 SQL 寫法、架構取捨或面試考題：
 > *
+## 🧩 《C# 也能完整 AI：TensorFlow.NET 實戰現場》配套資源
+
+### 1. 官方免費中文與核心文件（手機好滑）
+* **[Microsoft Learn：ML.NET 與 AI 開發（繁體中文）](https://learn.microsoft.com/zh-tw/dotnet/machine-learning/)** — 微軟官方免費教材，手機排版極佳，專講怎麼在 .NET / C# 裡做機器學習與模型推論
+* **[Microsoft Learn：C# 官方教學（繁體中文）](https://learn.microsoft.com/zh-tw/dotnet/csharp/)** — 查語法、LINQ、非同步與記憶體管理最權威
+* **[菜鳥教程 Runoob（C# 教學）](https://www.runoob.com/csharp/csharp-tutorial.html)** — 忘記基礎語法時，手機點開 10 秒就能對照範例
+
+### 2. 書中生態系（SciSharp / TensorFlow.NET）官方倉庫
+* **[TensorFlow.NET（SciSharp 官方 GitHub）](https://github.com/SciSharp/TensorFlow.NET)** — 書中主角，查最新 API 寫法、版本更新與 Issue 排錯必看（**注意**：跟書出版時的舊版語法可能有些微差異）
+* **[NumSharp（GitHub）](https://github.com/SciSharp/NumSharp)** — C# 版的 NumPy，處理矩陣、陣列與張量運算必查
+* **[SharpCV（GitHub）](https://github.com/SciSharp/SharpCV)** — C# 版的 OpenCV，搭配影像處理與 YoloV3 範例看最對口
+* **[SciSharp Stack 官方網站](https://scisharp.github.io/)** — 整個 C# 資料科學與 AI 生態系的總入口
+
+### 3. 觀念對照寶庫（用中文搞懂書裡原理）
+* **[動手學深度學習 D2L 中文版](https://zh.d2l.ai/)** — 雖然程式碼是 Python，但**張量、自動求導、DNN、CNN、GAN、遷移學習**的數學與原理完全相通，手機讀起來非常順
+* **[TensorFlow 官方教學（中文）](https://www.tensorflow.org/tutorials?hl=zh-tw)** — TensorFlow.NET 是高度對齊 Python TensorFlow API 的，遇到書裡看不懂的 API 參數，直接來這裡查中文說明最快
+
+---
+
+### 💡 讀這本書防踩坑小提醒（手機先記下來）
+* **版本差異**：電腦版安裝 NuGet 套件（如 `TensorFlow.NET`、`SciSharp.TensorFlow.Redist`）時，如果範例程式跑不動，優先確認套件版本是否跟深智官網下載的範例一致。
+* **GPU 環境**：CPU 版本最容易跑通；如果想跑 GPU，**CUDA + cuDNN 版本必須跟 `TensorFlow.Redist-Windows-GPU` 嚴格對應**，不然會直接找不到 DLL。
+* **零碎時間用法**：在外面等車時，先用手機看 `D2L 中文版` 搞懂觀念；回家坐到電腦前，再開 Visual Studio 跑書裡的 C# 範例。
+
 
